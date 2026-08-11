@@ -1,0 +1,40 @@
+{
+  "name": "nexera/pay-prestashop",
+  "description": "Nexera Pay payment module for PrestaShop 1.7 / 8.x. Mobile Money (M-Pesa, Airtel, Orange, Afrimoney) and Card (Visa/Mastercard) for the DRC and francophone Africa.",
+  "type": "prestashop-module",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Nexera Africa DRC",
+      "email": "contact@nexera.africa",
+      "homepage": "https://nexera.africa"
+    }
+  ],
+  "keywords": [
+    "prestashop",
+    "payment",
+    "mobile-money",
+    "mpesa",
+    "airtel-money",
+    "orange-money",
+    "afrimoney",
+    "cybersource",
+    "drc",
+    "africa"
+  ],
+  "require": {
+    "php": ">=8.0",
+    "ext-curl": "*",
+    "ext-json": "*",
+    "nexera/pay": "^1.0"
+  },
+  "autoload": {
+    "classmap": [
+      "classes/"
+    ]
+  },
+  "config": {
+    "prepend-autoloader": false,
+    "sort-packages": true
+  }
+}

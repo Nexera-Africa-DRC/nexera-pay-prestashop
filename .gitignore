@@ -1,0 +1,38 @@
+# Composer
+/vendor/
+composer.lock
+
+# PrestaShop build artifacts
+/config/
+/cache/
+/logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors / IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.phpintel/
+.phpstorm.meta.php
+
+# Local env
+.env
+.env.local
+.env.*.local
+
+# Node (if any tooling gets added later)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Packaged module
+/nexerapay-*.zip
+/dist/
+/build/
